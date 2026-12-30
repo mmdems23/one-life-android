@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.apponelife.mobile'
+ compileSdk 35
+ defaultConfig { applicationId 'com.apponelife.mobile'; minSdk 26; targetSdk 35; versionCode 227; versionName '2.2.7-test' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
