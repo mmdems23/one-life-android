@@ -1,2 +1,7 @@
-ONE LIFE Android 2.2.7 — тестовая онлайн-оболочка https://apponelife.com/.
-Создайте отдельный приватный репозиторий one-life-android. Загрузите android-test и .github в корень. Если Finder скрывает .github, нажмите Cmd+Shift+точка. В Actions выберите ONE LIFE Android test APK → Run workflow. После успешной сборки скачайте artifact ONE-LIFE-Android-test и распакуйте APK. Подпись debug предназначена для тестирования; для стабильных обновлений нужна постоянная подпись. Камера, авторизация, восстановление пароля и синхронизация требуют проверки на устройстве. Интернет необходим. Рабочий сайт не изменяется.
+ONE LIFE Android 2.2.7 — test build
+Upload all extracted contents to repository root, including .github.
+On macOS press Cmd+Shift+. to show hidden folders.
+Commit to main; open Actions and wait for the new run.
+Download ONE-LIFE-Android-test artifact, extract APK and install on Android.
+This is a debug-signed WebView test app using https://apponelife.com/.
+Not a production-signed release. Internet required.
